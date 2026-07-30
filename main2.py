@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 st.set_page_config(
-    page_title="Gemini AI ChatBot",
+    page_title="Gemini AI ChatBSot",
     page_icon="🤖",
     layout="centered",
     initial_sidebar_state="collapsed"
